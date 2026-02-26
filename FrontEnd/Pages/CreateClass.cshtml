@@ -1,0 +1,10 @@
+﻿@page
+@model FrontEnd.Pages.CreateClassModel
+<h2>Add Class</h2>
+<form method="post">
+    <div class="mb-3"><label>Class ID</label><input asp-for="ClassObj.CLASS_ID" class="form-control" /></div>
+    <div class="mb-3"><label>Time</label><input asp-for="ClassObj.MTG_TIME" class="form-control" /></div>
+    <div class="mb-3"><label>Room</label><input asp-for="ClassObj.ROOM" class="form-control" /></div>
+    <div class="mb-3"><label>Instructor ID</label><input asp-for="ClassObj.INST_ID" class="form-control" /></div>
+    <button type="submit" class="btn btn-primary">Save</button>
+</form>

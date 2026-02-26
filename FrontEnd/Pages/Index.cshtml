@@ -1,0 +1,15 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Home";
+}
+
+<div class="text-center">
+    <h1 class="display-4">University Portal</h1>
+    <p>Select a database to manage:</p>
+    <div class="row mt-5">
+        <div class="col-md-4"><a class="btn btn-primary w-100" asp-page="/Instructor">Instructors</a></div>
+        <div class="col-md-4"><a class="btn btn-success w-100" asp-page="/Student">Students</a></div>
+        <div class="col-md-4"><a class="btn btn-info w-100" asp-page="/Class">Classes</a></div>
+    </div>
+</div>

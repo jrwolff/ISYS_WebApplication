@@ -1,0 +1,36 @@
+﻿@model AppAssignment.CLASS
+
+@{
+    ViewData["Title"] = "Details";
+}
+
+<h1>Details</h1>
+
+<div>
+    <h4>CLASS</h4>
+    <hr />
+    <dl class="row">
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.MTG_TIME)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.MTG_TIME)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.INST_ID)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.INST_ID)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.ROOM)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.ROOM)
+        </dd>
+    </dl>
+</div>
+<div>
+    <a asp-action="Edit" asp-route-id="@Model?.CLASS_ID">Edit</a> |
+    <a asp-action="Index">Back to List</a>
+</div>

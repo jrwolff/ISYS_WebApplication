@@ -1,0 +1,11 @@
+﻿@page
+@model FrontEnd.Pages.CreateStudentModel
+<h2>Add New Student</h2>
+<form method="post">
+    <div class="mb-3"><label>Student ID</label><input asp-for="Student.Student_ID" class="form-control" /></div>
+    <div class="mb-3"><label>Name</label><input asp-for="Student.NAME" class="form-control" /></div>
+    <div class="mb-3"><label>Major</label><input asp-for="Student.MAJOR" class="form-control" /></div>
+    <div class="mb-3"><label>Grade Level</label><input asp-for="Student.GRADE_LVL" class="form-control" /></div>
+    <div class="mb-3"><label>Age</label><input asp-for="Student.AGE" class="form-control" /></div>
+    <button type="submit" class="btn btn-primary">Save</button>
+</form>

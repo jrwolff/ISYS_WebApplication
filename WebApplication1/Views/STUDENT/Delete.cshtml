@@ -1,0 +1,45 @@
+﻿@model AppAssignment.STUDENT
+
+@{
+    ViewData["Title"] = "Delete";
+}
+
+<h1>Delete</h1>
+
+<h3>Are you sure you want to delete this?</h3>
+<div>
+    <h4>STUDENT</h4>
+    <hr />
+    <dl class="row">
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.NAME)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.NAME)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.MAJOR)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.MAJOR)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.GRADE_LVL)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.GRADE_LVL)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.AGE)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.AGE)
+        </dd>
+    </dl>
+    
+    <form asp-action="Delete">
+        <input type="hidden" asp-for="Student_ID" />
+        <input type="submit" value="Delete" class="btn btn-danger" /> |
+        <a asp-action="Index">Back to List</a>
+    </form>
+</div>

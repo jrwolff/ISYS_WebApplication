@@ -1,0 +1,22 @@
+﻿@page
+@model FrontEnd.Pages.ClassModel
+@{
+    ViewData["Title"] = "Classes";
+}
+<h1>Class Schedule</h1>
+<p><a asp-page="./CreateClass" class="btn btn-primary">Create New Class</a></p>
+<table class="table table-bordered table-striped">
+    <thead><tr><th>Class ID</th><th>Time</th><th>Room</th><th>Instructor</th><th>Action</th></tr></thead>
+    <tbody>
+        @foreach (var c in Model.ClassList)
+        {
+            <tr>
+                <td>@c.CLASS_ID</td>
+                <td>@c.MTG_TIME</td>
+                <td>@c.ROOM</td>
+                <td>@c.INST_ID</td>
+                <td><a asp-page="./UpdateClass" asp-route-id="@c.CLASS_ID" class="btn btn-warning btn-sm">Edit</a></td>
+            </tr>
+        }
+    </tbody>
+</table>

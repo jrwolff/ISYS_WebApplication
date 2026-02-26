@@ -1,0 +1,42 @@
+﻿@model AppAssignment.STUDENT
+
+@{
+    ViewData["Title"] = "Details";
+}
+
+<h1>Details</h1>
+
+<div>
+    <h4>STUDENT</h4>
+    <hr />
+    <dl class="row">
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.NAME)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.NAME)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.MAJOR)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.MAJOR)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.GRADE_LVL)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.GRADE_LVL)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.AGE)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.AGE)
+        </dd>
+    </dl>
+</div>
+<div>
+    <a asp-action="Edit" asp-route-id="@Model?.Student_ID">Edit</a> |
+    <a asp-action="Index">Back to List</a>
+</div>

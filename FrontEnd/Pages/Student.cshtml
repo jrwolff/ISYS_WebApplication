@@ -1,0 +1,28 @@
+﻿@page
+@model FrontEnd.Pages.StudentModel
+@{
+    ViewData["Title"] = "Students";
+}
+
+<h1>Student List</h1>
+
+<p><a asp-page="./CreateStudent" class="btn btn-primary">Create New Student</a></p>
+
+<table class="table table-bordered table-striped">
+    <thead>
+        <tr><th>ID</th><th>Name</th><th>Major</th><th>Grade</th><th>Age</th><th>Action</th></tr>
+    </thead>
+    <tbody>
+        @foreach (var s in Model.StudentList)
+        {
+            <tr>
+                <td>@s.Student_ID</td>
+                <td>@s.NAME</td>
+                <td>@s.MAJOR</td>
+                <td>@s.GRADE_LVL</td>
+                <td>@s.AGE</td>
+                <td><a asp-page="./UpdateStudent" asp-route-id="@s.Student_ID" class="btn btn-warning btn-sm">Edit</a></td>
+            </tr>
+        }
+    </tbody>
+</table>

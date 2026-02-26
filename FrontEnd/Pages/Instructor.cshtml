@@ -1,0 +1,20 @@
+﻿@page
+@model FrontEnd.Pages.InstructorModel
+@{
+    ViewData["Title"] = "Instructors";
+}
+<h1>Instructor List</h1>
+<p><a asp-page="./CreateInstructor" class="btn btn-primary">Create New Instructor</a></p>
+<table class="table table-bordered table-striped">
+    <thead><tr><th>ID</th><th>Name</th><th>Action</th></tr></thead>
+    <tbody>
+        @foreach (var t in Model.Instructors)
+        {
+            <tr>
+                <td>@t.INST_ID</td>
+                <td>@t.NAME</td>
+                <td><a asp-page="./UpdateInstructor" asp-route-id="@t.INST_ID" class="btn btn-warning btn-sm">Edit</a></td>
+            </tr>
+        }
+    </tbody>
+</table>

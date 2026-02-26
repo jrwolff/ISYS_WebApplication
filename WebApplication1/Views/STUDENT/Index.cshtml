@@ -1,0 +1,53 @@
+﻿@model IEnumerable<AppAssignment.STUDENT>
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1>Index</h1>
+
+<p>
+    <a asp-action="Create">Create New</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.NAME)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.MAJOR)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.GRADE_LVL)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.AGE)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.NAME)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.MAJOR)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.GRADE_LVL)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.AGE)
+            </td>
+            <td>
+                <a asp-action="Edit" asp-route-id="@item.Student_ID">Edit</a> |
+                <a asp-action="Details" asp-route-id="@item.Student_ID">Details</a> |
+                <a asp-action="Delete" asp-route-id="@item.Student_ID">Delete</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>
